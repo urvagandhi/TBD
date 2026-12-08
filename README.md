@@ -795,6 +795,10 @@ Visit **http://localhost:5173** for the web app, or sideload `word-addin/manifes
 
 ---
 
+## Vercel deployment trigger
+
+For a Git-connected Vercel project, pushing a commit to its configured production branch starts a production deployment. This repository uses `main` as its intended production branch; verify that Vercel is configured to use it before relying on an automatic deployment.
+
 ## Running the Project
 
 ### Development
